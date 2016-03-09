@@ -1,1 +1,0 @@
-Iteration expected result: E-Market.war file.
