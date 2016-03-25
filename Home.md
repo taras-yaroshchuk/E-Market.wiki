@@ -2,7 +2,7 @@ Welcome to the E-Market wiki!
 
 Please, follow the listed iterations:
 
-1. [Configuration](Iteration-%231)
+1. [Configuration](Iteration-%2301)
 1. [Home page](Iteration-%232)
 1. [Database - main](Iteration-%233)
 1. [Database - java](Iteration-%234)
