@@ -7,4 +7,4 @@ Main task: working with files - download
 
 *Note: example formatting can be found [here](https://github.com/sidorowartem/E-Market/blob/master/E-Market/formatting_example.txt) or you can create your own format
 
-**Expected iteration result: user can add product into category. Product is available on home page and inside provided category**
+**Expected iteration result: user can download all products with prices and description**
